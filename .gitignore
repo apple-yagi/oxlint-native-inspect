@@ -1,0 +1,15 @@
+# dist
+dist/
+
+# Logs
+*.log
+.pnpm-debug.log*
+
+# Dependency directories
+node_modules/
+
+# TypeScript cache
+*.tsbuildinfo
+
+# macOS
+.DS_Store
