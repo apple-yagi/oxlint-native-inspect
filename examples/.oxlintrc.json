@@ -1,0 +1,17 @@
+{
+  // jsPlugins mixing: a plugin oxlint supports natively (aliased), an unaliased
+  // plugin whose meta.name we read, and a truly custom local plugin.
+  "jsPlugins": [
+    { "name": "import-js", "specifier": "eslint-plugin-import" },
+    "./custom-plugin.js"
+  ],
+  "rules": {
+    // Served by the aliased import-js plugin; has a native equivalent (import/no-cycle).
+    "import-js/no-cycle": "error",
+    "import-js/no-unresolved": ["warn", { "commonjs": true }],
+    // Served by the local custom plugin; NO native equivalent.
+    "my-custom/no-foo": "error",
+    // Disabled — should be ignored.
+    "import-js/no-self-import": "off"
+  }
+}
