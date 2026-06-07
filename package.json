@@ -1,0 +1,28 @@
+{
+  "name": "oxlint-native-inspect",
+  "version": "0.0.0",
+  "description": "Inspect which oxlint rules enabled via jsPlugins are also implemented natively.",
+  "type": "module",
+  "bin": {
+    "oxlint-native-inspect": "./dist/cli.js"
+  },
+  "main": "./dist/index.js",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "inspect": "tsx src/cli.ts",
+    "test": "tsx --test \"src/**/*.test.ts\""
+  },
+  "packageManager": "pnpm@11.5.2",
+  "devDependencies": {
+    "@types/node": "^25.9.1",
+    "oxlint": "^1.68.0",
+    "tsx": "^4.22.4",
+    "typescript": "^6.0.3"
+  },
+  "dependencies": {
+    "jsonc-parser": "^3.3.1"
+  }
+}
